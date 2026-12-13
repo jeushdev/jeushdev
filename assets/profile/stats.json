@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-12T18:14:53+08:00",
-  "contributions_last_year": 1922,
+  "updated_at": "2026-12-13T16:06:27+08:00",
+  "contributions_last_year": 1939,
   "public_repositories": 12,
   "followers": 12,
   "stars_on_public_repositories": 2,
@@ -11,34 +11,6 @@
   ],
   "scope": "Visible calendar follows account public settings; repository and star counts are public only.",
   "days": [
-    {
-      "date": "2025-12-07",
-      "level": 0
-    },
-    {
-      "date": "2025-12-08",
-      "level": 0
-    },
-    {
-      "date": "2025-12-09",
-      "level": 0
-    },
-    {
-      "date": "2025-12-10",
-      "level": 0
-    },
-    {
-      "date": "2025-12-11",
-      "level": 0
-    },
-    {
-      "date": "2025-12-12",
-      "level": 0
-    },
-    {
-      "date": "2025-12-13",
-      "level": 0
-    },
     {
       "date": "2025-12-14",
       "level": 0
@@ -1493,6 +1465,10 @@
     },
     {
       "date": "2026-12-12",
+      "level": 1
+    },
+    {
+      "date": "2026-12-13",
       "level": 0
     }
   ]
