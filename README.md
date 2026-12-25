@@ -25,7 +25,7 @@ CS @ **BatStateU** · Co-Founder & Co-Tech Lead @ **Camyx** · Philippines
 | :-- | :-- | :-- |
 | `01` | **[TrackStock](https://trackstock.jeushdev.me/)** | Inventory & branch operations. Solo build. |
 | `02` | **Sulyap Dental Studio** | Camyx clinic demo. Backend & automation; integration in progress. |
-| `03` | **[Campaign Brief Studio](https://github.com/jeushdev/campaign-brief-studio)** | AI campaign drafts + human review. Local demo. |
+| `03` | **[Paskan](https://github.com/jeushdev/paskan)** | 3D tree that turns into a QR for cash gifts. Solo build. |
 | `04` | **[ReVoice](https://github.com/jeushdev/revoice)** | Team hackathon project. Android contribution; AI integration unfinished. |
 
 ### `02` Activity
@@ -39,4 +39,4 @@ CS @ **BatStateU** · Co-Founder & Co-Tech Lead @ **Camyx** · Philippines
 
 ---
 
-[Email](mailto:jeushsamuelb@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jeush-samuel-bantayaon/) · **jeushdev.me** `coming soon`
+[Email](mailto:jeushsamuelb@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jeush-samuel-bantayaon/) · [**jeushdev.me**](https://www.jeushdev.me)
