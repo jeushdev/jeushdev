@@ -40,12 +40,12 @@ for mobile in (False,True):
     line=248 if mobile else 204
     content+=f'<path d="M {x} {line} H {w-x}" stroke="#434b48" stroke-dasharray="9 8"/>'
     if mobile:
-        content+=text('FULL-STACK DEVELOPMENT',x,198,19)
-        content+=text('AI & WORKFLOW AUTOMATION',x,228,19)
+        content+=text('AI-NATIVE DEVELOPER',x,198,19)
+        content+=text('WEBSITES & BUSINESS SOFTWARE',x,228,19)
     else:
-        content+=text('FULL-STACK DEVELOPMENT / AI & WORKFLOW AUTOMATION',x,243,20)
+        content+=text('AI-NATIVE DEVELOPER / WEBSITES & BUSINESS SOFTWARE',x,243,20)
     style='<style>.frame-1{opacity:0}.frame-0{animation:step0 .28s steps(1,end) infinite}.frame-1{animation:step1 .28s steps(1,end) infinite}@keyframes step0{0%,100%{opacity:1}50%{opacity:0}}@keyframes step1{0%,100%{opacity:0}50%{opacity:1}}@media(prefers-reduced-motion:reduce){.frame{animation:none}.frame-1{opacity:0}}</style>'
-    label='jeushdev — Full-stack development, AI and workflow automation. Pixel T-Rex from the portfolio intro.'
+    label='jeushdev, AI-native developer. Websites and business software. Pixel T-Rex from the portfolio intro.'
     svg=f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" role="img" aria-label="{html.escape(label)}"><title>{html.escape(label)}</title>{style}{content}</svg>\n'
     (OUT/('hero-mobile.svg' if mobile else 'hero.svg')).write_text(svg,encoding='utf-8')
 print('Built desktop and mobile pixel headers.')

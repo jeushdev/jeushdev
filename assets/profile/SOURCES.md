@@ -1,6 +1,6 @@
 # Profile graphic sources
 
-This README follows the byte theme of the owner's portfolio `DinoPreloader`: a carbon canvas (#080808), warm white pixels (#EEECE6), a running T-Rex, compact monospace context, numbered project rows, technology icons, and a dated activity snapshot. The portfolio files remain unchanged. `jeushdev.me` is a future domain, shown as coming soon.
+This README follows the byte theme of the owner's portfolio `DinoPreloader`: a carbon canvas (#080808), warm white pixels (#EEECE6), a running T-Rex, compact monospace context, numbered project rows, technology icons, and a dated activity snapshot. The portfolio files remain unchanged. `jeushdev.me` is the live portfolio.
 
 ## Header and icons
 

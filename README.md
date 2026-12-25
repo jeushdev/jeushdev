@@ -1,7 +1,7 @@
 <h1>
 <picture>
   <source media="(max-width: 600px)" srcset="assets/profile/hero-mobile.svg">
-  <img src="assets/profile/hero.svg" width="1200" alt="jeushdev — Full-stack development, AI and workflow automation.">
+  <img src="assets/profile/hero.svg" width="1200" alt="jeushdev, AI-native developer. Websites and business software.">
 </picture>
 </h1>
 
@@ -39,4 +39,4 @@ CS @ **BatStateU** · Co-Founder & Co-Tech Lead @ **Camyx** · Philippines
 
 ---
 
-[Email](mailto:jeushsamuelb@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jeush-samuel-bantayaon/) · [**jeushdev.me**](https://www.jeushdev.me)
+[Email](mailto:jeushsamuelb@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jeush-samuel-bantayaon-2ab40b370/) · [**jeushdev.me**](https://www.jeushdev.me)
