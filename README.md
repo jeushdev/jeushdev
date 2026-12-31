@@ -32,7 +32,7 @@ CS @ **BatStateU** · Co-Founder & Co-Tech Lead @ **Camyx** · Philippines
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/profile/activity-mobile.svg">
-  <img src="assets/profile/activity.svg" width="1200" alt="GitHub activity: 2,270 contributions in the last year; 15 public repositories; 12 followers; 2 public repository star. Snapshot 2026-12-30. Contribution calendar follows.">
+  <img src="assets/profile/activity.svg" width="1200" alt="GitHub activity: 2,270 contributions in the last year; 15 public repositories; 12 followers; 2 public repository star. Snapshot 2026-12-31. Contribution calendar follows.">
 </picture>
 
 <sub>GitHub-visible activity · [data](assets/profile/stats.json)</sub>
